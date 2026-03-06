@@ -2,19 +2,26 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# CareExplain AI
 
-This contains everything you need to run your app locally.
+AI-powered system that helps patients understand complex medical documents and prepare questions for their doctors.
 
-View your app in AI Studio: https://ai.studio/apps/60539bdf-1538-4c75-8c9a-bd5e60a46ee7
+## Hackathon
+Color Hacks + Northwestern NSBE Hackathon  
+Hosted by Google & Northwestern University
 
-## Run Locally
+## Awards
+🏆 Best Social Good  
+🏆 Best Health Equity  
+🏆 Best Use of Google API
 
-**Prerequisites:**  Node.js
+## Devpost Project Page
+https://devpost.com/software/careexplainai
 
+## My Role
+- Designed system architecture
+- Integrated AI document analysis
+- Built backend workflow for medical document parsing
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Original Repository
+(https://github.com/sahtserhs/CareExplainAI)
