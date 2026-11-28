@@ -45,7 +45,26 @@ As the team lead of a three-member development team, my responsibilities include
 - Implementing document parsing and structured prompts
 - Coordinating development tasks and priorities
 
-## 5. Challenges and Lessons Learned
+## 5. System Workflow
+
+The following diagram illustrates the simplified workflow of CareExplainAI, from medical document upload to AI-powered patient assistance.
+
+```mermaid
+flowchart TD
+    A[Patient uploads medical document] --> B[React + TypeScript Frontend]
+    B --> C[Node.js + Express Backend]
+    C --> D[Google Gemini API]
+    D --> E[Simplified Medical Explanation]
+    E --> F[Multilingual Translation]
+    E --> G[AI Chat Assistant]
+    E --> H[Text-to-Speech]
+    classDef default fill:#e8f4fc,stroke:#3276b1,color:#172b4d
+    classDef ai fill:#d9e9ff,stroke:#2563eb,color:#172b4d
+    class D ai
+```
+
+
+## 6. Challenges and Lessons Learned
 
 One of our biggest challenges was integrating multiple features within a limited hackathon timeframe.
 
@@ -53,7 +72,7 @@ We encountered issues involving overlapping audio playback, maintaining conversa
 
 This experience strengthened my understanding of full-stack development, AI integration, rapid prototyping, debugging, and collaborative software development.
 
-## 6. Awards and Recognition
+## 7. Awards and Recognition
 
 🏆 Best Social Good
 
@@ -61,11 +80,11 @@ This experience strengthened my understanding of full-stack development, AI inte
 
 🏆 Best Use of Gemini API
 
-## 7. Project Demonstration
+## 8. Project Demonstration
 
 [View our project on Devpost](https://devpost.com/software/careexplainai)
 
-## 8. Team and Credits
+## 9. Team and Credits
 
 CareExplainAI was developed collaboratively by:
 
