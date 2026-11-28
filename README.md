@@ -1,27 +1,78 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🩺 CareExplainAI
 
-# CareExplain AI
+**Your Multilingual AI Healthcare Companion**
 
-AI-powered system that helps patients understand complex medical documents and prepare questions for their doctors.
+An award-winning AI application designed to make medical information more accessible to patients from diverse linguistic backgrounds.
 
-## Hackathon
-Color Hacks + Northwestern NSBE Hackathon  
-Hosted by Google & Northwestern University
+## 1. Project Overview
 
-## Awards
-🏆 Best Social Good  
-🏆 Best Health Equity  
-🏆 Best Use of Google API
+Medical documents often contain complicated terminology that patients struggle to understand. This problem becomes even more significant for immigrants and individuals with limited English proficiency.
 
-## Devpost Project Page
-https://devpost.com/software/careexplainai
+My team developed CareExplainAI during the Color Hacks × Northwestern NSBE Hackathon to address this communication barrier using artificial intelligence.
 
-## My Role
-- Designed system architecture
-- Integrated AI document analysis
-- Built backend workflow for medical document parsing
+## 2. Key Features
 
-## Original Repository
-(https://github.com/sahtserhs/CareExplainAI)
+- Medical document upload and analysis
+- Plain-language explanations of medical information
+- Multilingual translation, including Burmese and Nepali
+- AI-powered conversational assistance
+- Text-to-speech functionality
+- Healthcare clinic locator
+
+The application is intended to support healthcare understanding, not replace professional medical advice.
+
+## 3. Technologies and Implementation
+
+| Component | Technology |
+|---|---|
+| Frontend | React, TypeScript |
+| Styling | Tailwind CSS |
+| Artificial Intelligence | Google Gemini API |
+| Backend | Node.js, Express |
+| Database | SQLite |
+| Voice Playback | Web Speech API |
+| Build Tool | Vite |
+
+The system combines document processing, AI-generated explanations, translation, and conversational assistance within a unified interface.
+
+## 4. My Contributions
+
+As the team lead of a three-member development team, my responsibilities included:
+
+- Designing the system architecture
+- Developing backend workflows
+- Integrating the Gemini API
+- Implementing document parsing and structured prompts
+- Coordinating development tasks and priorities
+
+## 5. Challenges and Lessons Learned
+
+One of our biggest challenges was integrating multiple features within a limited hackathon timeframe.
+
+We encountered issues involving overlapping audio playback, maintaining conversation context, and coordinating different application components.
+
+This experience strengthened my understanding of full-stack development, AI integration, rapid prototyping, debugging, and collaborative software development.
+
+## 6. Awards and Recognition
+
+🏆 Best Social Good
+
+🏆 Best Health Equity
+
+🏆 Best Use of Gemini API
+
+## 7. Project Demonstration
+
+[View our project on Devpost](https://devpost.com/software/careexplainai)
+
+## 8. Team and Credits
+
+CareExplainAI was developed collaboratively by:
+
+- La Min Aung
+- Myat Min Htoo
+- Shuvam Shrestha
+
+[Original Repository](https://github.com/sahtserhs/CareExplainAI)
+
+This repository is a fork of our collaborative hackathon project.
